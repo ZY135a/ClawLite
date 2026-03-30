@@ -1,0 +1,44 @@
+# =========================
+# Core runtime dependencies
+# =========================
+python-dotenv
+lark-oapi
+psycopg[binary]
+pydantic>=2
+requests
+jieba
+
+# LangChain / LangGraph (LLM best practices)
+langchain
+langchain-core
+langchain-deepseek
+langgraph
+langgraph-checkpoint-postgres
+
+# LlamaIndex (memory + embeddings + pgvector)
+llama-index-core
+llama-index-embeddings-huggingface
+llama-index-vector-stores-postgres
+sqlalchemy
+pgvector
+
+# =========================
+# Optional: sandbox service
+# =========================
+# fastapi
+# uvicorn[standard]
+# playwright
+
+# =========================
+# Optional: content extraction
+# =========================
+# trafilatura
+# readability-lxml
+# beautifulsoup4
+# lxml
+
+# =========================
+# Optional: ML runtime
+# =========================
+# torch
+# sentence-transformers

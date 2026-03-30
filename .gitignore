@@ -1,0 +1,14 @@
+# 环境变量与本地密钥
+.env
+.env.*
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 本地缓存与生成物
+.hf_cache/
+sandbox_workspace/
+
+# 本地测试/输出
+*.log
